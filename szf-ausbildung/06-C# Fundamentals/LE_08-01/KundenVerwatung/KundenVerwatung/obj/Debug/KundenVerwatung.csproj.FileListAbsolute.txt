@@ -1,0 +1,99 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\LoginView.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\MainWindow.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\App.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung_MarkupCompile.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung_MarkupCompile.lref
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\MySql.Data.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Buffers.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.IO.Pipelines.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Memory.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\ZstdSharp.dll
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\MySql.Data.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Buffers.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.IO.Pipelines.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Memory.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\LoginView.baml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\MainWindow.baml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.g.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.Properties.Resources.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.GenerateResource.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.CopyComplete
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.pdb
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.exe.config
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.exe
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\KundenVerwatung.pdb
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\BouncyCastle.Cryptography.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Hash.xxHash.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\MySql.Data.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Buffers.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.IO.Pipelines.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Memory.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Numerics.Vectors.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\ZstdSharp.dll
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\BouncyCastle.Cryptography.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.pdb
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Google.Protobuf.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\K4os.Hash.xxHash.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\MySql.Data.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Buffers.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.IO.Pipelines.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Memory.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Numerics.Vectors.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.AssemblyReference.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\LoginView.g.cs
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\MainWindow.g.cs
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\App.g.cs
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung_MarkupCompile.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung_MarkupCompile.lref
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\LoginView.baml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\Views\MainWindow.baml
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.g.resources
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.Properties.Resources.resources
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.GenerateResource.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.csproj.CoreCompileInputs.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVe.B60C633C.Up2Date
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.exe
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_08-01\KundenVerwatung\KundenVerwatung\obj\Debug\KundenVerwatung.pdb

@@ -1,0 +1,158 @@
+﻿<Window x:Class="InvoiceMaker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:InvoiceMaker.Operations"
+        mc:Ignorable="d"
+        Title="WPFBau Rechnungssystem" Height="620" Width="800" Margin="10"
+        Background="LightGray" 
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Content="WPFBau Rechnungssystem" 
+               FontSize="32" FontWeight="Bold"
+               HorizontalAlignment="Center" Margin="20"/>
+
+        <WrapPanel Grid.Row="1">
+            <Label Content="Kunden Name"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <TextBox x:Name="txtCustomerName"
+                     Width="460" Height="30" Margin="10" FontSize="14"
+                     FontFamily="Arial" Background="White">
+                <TextBox.Text>
+                    <Binding Path="CustomerName" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <local:Validity ValidationType="Required"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+        </WrapPanel>
+
+        <Label Content="{Binding ElementName=txtCustomerName, Path=(Validation.Errors)[0].ErrorContent}" 
+                Grid.Row="2" Width="400" Height="25" 
+                FontSize="10" FontFamily="Arial"/>
+
+        <WrapPanel Grid.Row="3">
+            <Label Content="Kunden Nummer"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <TextBox x:Name="txtCustomerNumber" 
+                     Width="260" Height="30" Margin="10"
+                     FontSize="14" FontFamily="Arial" Background="White">
+                <TextBox.Text>
+                    <Binding Path="CustomerNumber" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <local:Validity ValidationType="CustomerNumber"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <Label Content="Format : KU - xxxx"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+        </WrapPanel>
+        <Label Content="{Binding ElementName=txtCustomerNumber, Path=(Validation.Errors)[0].ErrorContent}"
+               Grid.Row="4"
+               Width="400" Height="25" 
+               FontSize="10" FontFamily="Arial"/>
+        
+        <WrapPanel Grid.Row="5">
+            <Label Content="Warenbezeichnung"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <TextBox x:Name="txtDescription"
+                     Width="280" Height="30" Margin="10" 
+                     FontSize="14" FontFamily="Arial" Background="White">
+                <TextBox.Text>
+                    <Binding Path="ProductDescription" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <local:Validity ValidationType="Required"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+
+            <Label Content="Anzahl"
+                   Width="100" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <TextBox x:Name="txtQuantity"
+                     Width="50" Height="30" Margin="10"
+                     FontSize="14" FontFamily="Arial" Background="White">
+                <TextBox.Text>
+                    <Binding Path="Quantity" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <local:Validity ValidationType="Int"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+        </WrapPanel>
+        <WrapPanel Grid.Row="6">
+            <Label Content="{Binding ElementName=txtDescription, Path=(Validation.Errors)[0].ErrorContent}"
+                   Width="350" Height="25" Margin="10" 
+                   FontSize="10" FontFamily="Arial"/>
+
+            <Label Content="{Binding ElementName=txtQuantity, Path=(Validation.Errors)[0].ErrorContent}"
+                   Width="350" Height="25" Margin="10" 
+                   FontSize="10" FontFamily="Arial"/>
+        </WrapPanel>
+        <WrapPanel Grid.Row="7">
+            <Label Content="Price pro Stück"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <TextBox Width="200" Height="30" Margin="10" FontSize="14" FontFamily="Arial" Background="White">
+                <TextBox.Text>
+                    <Binding Path="Price" UpdateSourceTrigger="PropertyChanged">
+                        <Binding.ValidationRules>
+                            <local:Validity ValidationType="Double"/>
+                        </Binding.ValidationRules>
+                    </Binding>
+                </TextBox.Text>
+            </TextBox>
+            <Label Content="Euro"
+                   Width="100" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+        </WrapPanel>
+        <WrapPanel Grid.Row="8" Margin="10" >
+            <Label Content="Gesamt Preis"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+            <Label Content="{Binding TotalPrice, StringFormat={}{0:C2}}"
+                   Width="200" Margin="10" 
+                   FontSize="18" FontWeight="Bold" FontFamily="Arial Black"/>
+        </WrapPanel>
+        <WrapPanel Grid.Row="9">
+            <Button Content="Preis Berechnen" Command="{Binding CalculateCommand}"
+                Grid.Row="7"     
+                Width="220" Height="50" Margin="10"
+                FontSize="20" FontWeight="Bold" FontFamily="Arial Black"
+                Background="DeepSkyBlue"/>
+            <Button Content="Rechnung Speichern" Command="{Binding SaveCommand}"
+                Grid.Row="7"     
+                Width="250" Height="50" Margin="10"
+                FontSize="20" FontWeight="Bold" FontFamily="Arial Black"
+                Background="DeepSkyBlue"/>
+        </WrapPanel>
+        
+    </Grid>
+</Window>

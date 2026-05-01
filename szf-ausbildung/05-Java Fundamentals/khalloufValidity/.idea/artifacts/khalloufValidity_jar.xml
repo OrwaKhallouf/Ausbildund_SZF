@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="khalloufValidity:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/khalloufValidity_jar</output-path>
+    <root id="archive" name="khalloufValidity.jar">
+      <element id="module-output" name="khalloufValidity" />
+    </root>
+  </artifact>
+</component>

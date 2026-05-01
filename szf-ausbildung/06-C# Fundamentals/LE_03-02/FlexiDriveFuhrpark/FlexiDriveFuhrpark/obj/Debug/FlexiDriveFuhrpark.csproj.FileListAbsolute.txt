@@ -1,0 +1,8 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\bin\Debug\FlexiDriveFuhrpark.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\bin\Debug\FlexiDriveFuhrpark.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\bin\Debug\FlexiDriveFuhrpark.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\obj\Debug\FlexiDriveFuhrpark.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\obj\Debug\FlexiDriveFuhrpark.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\obj\Debug\FlexiDriveFuhrpark.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\obj\Debug\FlexiDriveFuhrpark.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_03-02\FlexiDriveFuhrpark\FlexiDriveFuhrpark\obj\Debug\FlexiDriveFuhrpark.pdb

@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{%block body%}
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <div style="text-align: center; margin-bottom: 10px; color: red;">{{ message }}</div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+{% if logged_in %}
+    <div style="text-align:center; margin-top:50px;">
+      <h1>Sie sind bereits angemeldet.</h1>
+      <a href="{{ url_for('logout') }}">
+          <button type="button" class="form-button">Abmelden</button>
+      </a>
+    </div>
+  {% else %}
+    <form style="width: 300px; margin:  auto;" method="POST" action="{{ url_for('login') }}">
+        <p style="font-size:36px">Kunden Anmeldung</p><br>
+        <input type="email" class="form-input" name="email" placeholder="E-Mail"><br>
+        <input type="password" class="form-input" name="password" placeholder="password" ><br>
+        <button type="submit" class="form-button">Anmelden</button><br>
+        <div style="width: 300px; margin: auto; text-align: center; margin-top: 10px;">
+            <a href="{{ url_for('register') }}">
+                <button type="button" class="form-button">Registrieren</button>
+            </a>
+        </div>
+    </form>
+{% endif %}
+{%endblock%}

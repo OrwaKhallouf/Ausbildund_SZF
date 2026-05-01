@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block body %}
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% if messages %}
+    {% for category, message in messages %}
+      <label class="flash {{ category }}">{{ message }}</label>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+<div class="form-container">
+    <form method="POST">
+        <select class="choice" name="customer_type" required>
+            <option value="private">Privatkunde</option>
+            <option value="company">Firma</option>
+        </select>
+        <input type="text" class="form-input" name="name" placeholder="Vorname Nachname">
+        <input type="text" class="form-input" name="address" placeholder="Adresse">
+        <input type="email" class="form-input" name="email" placeholder="E-Mail">
+        <input type="text" class="form-input" name="telefon" placeholder="Telefon">
+        <input type="password" name="password" placeholder="Passwort" class="form-input">
+        <input type="date" class="form-input" name="birthday" placeholder="Geburtsdatum">
+        <input type="text" class="form-input" name="company_number" placeholder="Firmennummer (nur für Firma)">
+        <button class="form-button">Registrieren</button>
+    </form>
+</div>
+{% endblock %}
+

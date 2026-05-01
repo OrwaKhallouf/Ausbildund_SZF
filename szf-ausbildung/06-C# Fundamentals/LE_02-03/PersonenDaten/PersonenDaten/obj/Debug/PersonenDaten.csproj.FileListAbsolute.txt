@@ -1,0 +1,15 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.pdb
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.exe.config
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.exe
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\bin\Debug\PersonenDaten.pdb
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.csproj.AssemblyReference.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.csproj.CoreCompileInputs.cache
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.exe
+D:\Ausbildung Fohnsdorf\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-03\PersonenDaten\PersonenDaten\obj\Debug\PersonenDaten.pdb

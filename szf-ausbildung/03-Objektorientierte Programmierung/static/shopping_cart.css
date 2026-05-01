@@ -1,0 +1,26 @@
+.product-card {
+  background-color: #f0f0f0;
+  border: 2px solid #ddd;
+  border-radius: 20px;
+  padding: 25px;
+}
+.delete-button {
+    padding: 10px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: white;
+    border: none;
+    background-color: #FF0000;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.order-button {
+    padding: 10px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: white;
+    border: none;
+    background-color: #008000;
+    border-radius: 15px;
+    cursor: pointer;
+}

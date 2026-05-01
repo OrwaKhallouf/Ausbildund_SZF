@@ -1,0 +1,8 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\bin\Debug\GitHup.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\bin\Debug\GitHup.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\bin\Debug\GitHup.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\obj\Debug\GitHup.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\obj\Debug\GitHup.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\obj\Debug\GitHup.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\obj\Debug\GitHup.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-02\GitHup\GitHup\obj\Debug\GitHup.pdb

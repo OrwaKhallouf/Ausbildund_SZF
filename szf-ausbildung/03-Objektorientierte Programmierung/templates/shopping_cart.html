@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{%block body%}
+    {% if cart_items %}
+        {% for item in cart_items %}
+        <div class="product-card">
+            <h3>{{ item.name }}</h3>
+            <p>Preis: {{ item.price }} €</p>
+            <p>Menge: {{ item.quantity }}</p>
+            <p>Gewicht: {{ item.weight }} €</p>
+            <p>Typ: {{ item.type }}</p>
+        </div>
+        <form method="POST" action="{{ url_for('remove_item') }}">
+            <input type="hidden" name="product_id" value="{{ item.id }}">
+            <button type="submit" class="delete-button" >Entfernen</button>
+        </form>
+        {% endfor %}
+        <hr><strong style="text-align: center">Summe: {{ total }} €</strong><hr>
+        <form method="POST" action="{{ url_for('empty_cart') }}">
+            <button type="submit" class="delete-button" >Warenkorb Entleeren</button>
+        </form>
+        <form method="POST" action="{{ url_for('shopping_cart') }}">
+            <button type="submit" class="order-button">Jetzt bestellen</button>
+        </form>
+    {% else %}
+        <p>Ihr Warenkorb ist leer.</p>
+    {% endif %}
+{%endblock%}

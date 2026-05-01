@@ -1,0 +1,8 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\bin\Debug\DataReader.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\bin\Debug\DataReader.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\bin\Debug\DataReader.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\obj\Debug\DataReader.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\obj\Debug\DataReader.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\obj\Debug\DataReader.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\obj\Debug\DataReader.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_05-01\DataReader\DataReader\obj\Debug\DataReader.pdb

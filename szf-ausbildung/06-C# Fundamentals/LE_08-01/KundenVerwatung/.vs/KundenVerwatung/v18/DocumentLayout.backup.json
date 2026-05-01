@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\databasemanager\\userdatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\databasemanager\\userdatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|d:\\ausbildung fohnsdorf\\github\\szf-ausbildung\\07 c# fundamentals\\le_08-01\\kundenverwatung\\kundenverwatung\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\databasemanager\\customerdatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\databasemanager\\customerdatabasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\views\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\kundenverwatung\\viewmodels\\relaycommanduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5160CB36-CF87-439A-B8A9-ABAB9F2F249C}|KundenVerwatung\\KundenVerwatung.csproj|solutionrelative:kundenverwatung\\viewmodels\\relaycommanduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "KundenVerwatung\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:02.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.xaml.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\App.xaml.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.xaml.cs",
+              "RelativeToolTip": "KundenVerwatung\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:03.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDatabaseManager.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\DatabaseManager\\UserDatabaseManager.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\DatabaseManager\\UserDatabaseManager.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\DatabaseManager\\UserDatabaseManager.cs",
+              "RelativeToolTip": "KundenVerwatung\\DatabaseManager\\UserDatabaseManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:04.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KundenVerwatung\\Views\\MainWindow.xaml",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "KundenVerwatung\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T18:16:04.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.config",
+              "RelativeDocumentMoniker": "KundenVerwatung\\App.config",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.config",
+              "RelativeToolTip": "KundenVerwatung\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-26T18:17:50.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "KundenVerwatung\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwDoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:04.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Models\\User.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\Models\\User.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Models\\User.cs",
+              "RelativeToolTip": "KundenVerwatung\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:04.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\Models\\Customer.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Models\\Customer.cs",
+              "RelativeToolTip": "KundenVerwatung\\Models\\Customer.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAIwCgAAAAJAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:03.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerDatabaseManager.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\DatabaseManager\\CustomerDatabaseManager.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\DatabaseManager\\CustomerDatabaseManager.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\DatabaseManager\\CustomerDatabaseManager.cs",
+              "RelativeToolTip": "KundenVerwatung\\DatabaseManager\\CustomerDatabaseManager.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAswBcAAABJAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:03.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginView.xaml",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Views\\LoginView.xaml",
+              "RelativeDocumentMoniker": "KundenVerwatung\\Views\\LoginView.xaml",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\Views\\LoginView.xaml",
+              "RelativeToolTip": "KundenVerwatung\\Views\\LoginView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T18:16:04.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.xaml",
+              "RelativeDocumentMoniker": "KundenVerwatung\\App.xaml",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\App.xaml",
+              "RelativeToolTip": "KundenVerwatung\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T18:16:04.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "KundenVerwatung\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AQIAACYAAAAAAAAAAAAgwBIAAAAPAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:04.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "KundenVerwatung\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:04.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "KundenVerwatung\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAUwBgAAAA3AAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:04.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RelayCommandUser.cs",
+              "DocumentMoniker": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\RelayCommandUser.cs",
+              "RelativeDocumentMoniker": "KundenVerwatung\\ViewModels\\RelayCommandUser.cs",
+              "ToolTip": "D:\\Ausbildung Fohnsdorf\\GitHub\\szf-ausbildung\\07 C# Fundamentals\\LE_08-01\\KundenVerwatung\\KundenVerwatung\\ViewModels\\RelayCommandUser.cs",
+              "RelativeToolTip": "KundenVerwatung\\ViewModels\\RelayCommandUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAkAAAA",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALNSURBVDhP7ZNNSBRhGMf/7zuz66gzuequXwgKm\u002BtHkIibdEgEDe1QCCEEKaKXhE75QXnIUjwJ5uIhkAiDEDvkQVTELQ8aHlTm4iorrhqLlrq6m7vtau7OzE6nERU8RTd/pwee//Pjgfd9gCv\u002BFUYrVjwrfMWjimRdsU6QbkuCsdwo5N/PF0pqSvTOcecfAPD7/Yl8GZ/ouu7SB2YC4ba2NtNWwdY15aaCg9mDCABQTRg5jjSBgSjrZZGlrChHZZFQIrIMa9MyChQbS1mRYzlbKBQyhqPhKR10YpgJN2kZAgAOt6PDvmGvW9pZsnAMh4LUAvAxPOSojLAcnmgsbqxXoNj65/rvzW7OproP3R6O5RxFmUWl6wfr3OHxoYsSOrTxaqObAsD8j/lbbp/boqoqqixVocKMwjdFGUVdOcacrjQ\u002B7VNCQoIUVaPL6UJ6wMSbQAgJxOnjHHmmPEmIEQCCHQCb2paoeV8z9vjDY7VrossTDAY/\u002Bv3\u002BpNPmGXy/fWM9X3pUc7d5fD\u002B0n\u002B4L\u002BH42DDWo5m5zp5ahALDmXYOe1cMQZ1gUBKHeYDD8OitSVZUGg8EUb8jLHUWOABXcwNxAiifoYSJKBASEz3ydmXQqlBUZAMBS9qznFO0B\u002Br71lY44RiBFpTuD84P22uFao7gtQokqTziWs0ETZidm40Q\u002BgWPPcdEFAIiPjw9AxYvqG9WOMnMZWMouW0yW5\u002B3l7YFcUy4ooROEkLcAwAJAZV4lnHtOuPZdlubPzZ2VeZXg9Ty8IS92g7suSukwgK8\u002Bv8\u002B4tLOUS0Fd9qf2Ma/fa5pcnRRAMLP\u002Bcn0R2rdZ\u002BL7QMeWcqlvxrFiS4pKQn5KPWF0spKiEiByZaLnb8uDC0pdCtGJ6dbrV7XO3ji6PYjuwDYYyMCebkZWYNd37sLf\u002B/NjlnF4KB\u002B4dACuVqZUSalVV1cqojFWRlGfnR6743/wF2Ocp0aqGDqUAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-03-26T18:16:04.729Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

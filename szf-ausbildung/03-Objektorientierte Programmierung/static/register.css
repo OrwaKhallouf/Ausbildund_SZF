@@ -1,0 +1,65 @@
+.form-input {
+    display: block;
+    margin-bottom:20px;
+    padding: 10px;
+    width: 500px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+.form-button {
+    padding: 10px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 200px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    background-color: #008000;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.choice {
+    padding: 10px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    background-color: #000080;
+    border-radius: 25px;
+}
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.flash.success { background-color: green;
+                font-size: 22px;
+                display: flex;
+                justify-content: center;;
+                width: 100%;
+                }
+.flash.warning { background-color: orange;
+                font-size: 22px;
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                width: 100%;
+                }
+.flash.danger  { background-color: red;
+                font-size: 22px;
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                width: 100%;
+                }

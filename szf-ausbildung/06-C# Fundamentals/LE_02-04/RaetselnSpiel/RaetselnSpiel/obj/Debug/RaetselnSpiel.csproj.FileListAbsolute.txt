@@ -1,0 +1,8 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\bin\Debug\RaetselnSpiel.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\bin\Debug\RaetselnSpiel.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\bin\Debug\RaetselnSpiel.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\obj\Debug\RaetselnSpiel.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\obj\Debug\RaetselnSpiel.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\obj\Debug\RaetselnSpiel.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\obj\Debug\RaetselnSpiel.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_02-04\RaetselnSpiel\RaetselnSpiel\obj\Debug\RaetselnSpiel.pdb

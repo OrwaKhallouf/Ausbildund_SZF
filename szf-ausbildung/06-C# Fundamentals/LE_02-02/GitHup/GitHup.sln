@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32526.322
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GitHup", "GitHup\GitHup.csproj", "{CF4CDE53-097B-4005-BD39-4D1D32E5D40D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF4CDE53-097B-4005-BD39-4D1D32E5D40D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF4CDE53-097B-4005-BD39-4D1D32E5D40D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF4CDE53-097B-4005-BD39-4D1D32E5D40D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF4CDE53-097B-4005-BD39-4D1D32E5D40D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {173C39A5-41B6-4E4D-9985-0E7780C19A64}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,16 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\bin\Debug\EmpolyeeManager.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\bin\Debug\EmpolyeeManager.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\bin\Debug\EmpolyeeManager.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\MainWindow.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\App.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager_MarkupCompile.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager_MarkupCompile.lref
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\MainWindow.baml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.g.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.Properties.Resources.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.csproj.GenerateResource.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_06-01\EmpolyeeManager\EmpolyeeManager\obj\Debug\EmpolyeeManager.pdb

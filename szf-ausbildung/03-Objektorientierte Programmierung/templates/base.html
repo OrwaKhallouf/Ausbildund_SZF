@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+  {% if css_login %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='login.css') }}">
+  {% endif %}
+  {% if css_register %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+  {% endif %}
+  {% if css_cart %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='shopping_cart.css') }}">
+  {% endif %}
+</head>
+<body>
+  <div class="toolbar">
+    <div style="font-size: 28px">Onlineshop</div>
+    <div class="toolbar-items">
+      <a href="{{ url_for('shopping_cart') }}">Warenkorp</a>
+      <a href="{{ url_for('base') }}">Haupt Seite</a>
+      <a href="{{ url_for('login') }}">Anmelden</a>
+    </div>
+  </div>
+  {% block body %}
+    <br>
+    <form method="POST" action="{{ url_for('base') }}">
+      <button type="submit" name="product_type" value="Book" class="form-button">BÜCHER</button>
+      <button type="submit" name="product_type" value="Clothes" class="form-button">KLEIDUNG</button>
+      <button type="submit" name="product_type" value="Electronic" class="form-button">ELEKTRONIK</button>
+    </form>
+    <div>
+    {% if products %}
+    <div>
+    {% for product in products %}
+      <div class="product-card">
+        <h1>{{product.name}}</h1>
+        <p>Preis: {{product.price}} €</p>
+        <p>Gewicht: {{ product.weight }} kg</p>
+        {% if product.__class__.__name__ == 'Book' %}
+          <p>Autor: {{product.author}}</p>
+          <p>Seiten: {{product.pages}}</p>
+        {% elif product.__class__.__name__ == 'Clothes' %}
+          <p>Größe: {{product.size}}</p>
+          <p>Farbe: {{product.color}}</p>
+        {% elif product.__class__.__name__ == 'Electronic' %}
+          <p>Marke: {{product.brand}}</p>
+          <p>Garantie: {{product.warranty}}</p>
+        {% endif %}
+        <form method="POST" action="{{ url_for('add_to_cart') }}">
+          <input type="hidden" name="product_id" value="{{ product.id }}">
+          <input type="hidden" name="product_type" value="{{ product.__class__.__name__ }}">
+          <button type="submit" class="item-button">In Warenkorb</button>
+        </form>
+      </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <h1>Wählen Sie eine Kategorie.</h1>
+  {% endif %}
+    </div>
+  {% endblock %}
+</body>
+</html>

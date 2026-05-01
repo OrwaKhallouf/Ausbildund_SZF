@@ -1,0 +1,16 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\bin\Debug\KundenFilter.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\bin\Debug\KundenFilter.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\bin\Debug\KundenFilter.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\MainWindow.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\App.g.cs
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter_MarkupCompile.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter_MarkupCompile.lref
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\MainWindow.baml
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.g.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.Properties.Resources.resources
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.csproj.GenerateResource.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_7\KundenFilter\KundenFilter\obj\Debug\KundenFilter.pdb

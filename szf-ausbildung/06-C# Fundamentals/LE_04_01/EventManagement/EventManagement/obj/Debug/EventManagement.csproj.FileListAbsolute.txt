@@ -1,0 +1,8 @@
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\obj\Debug\EventManagement.csproj.AssemblyReference.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\obj\Debug\EventManagement.csproj.SuggestedBindingRedirects.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\obj\Debug\EventManagement.csproj.CoreCompileInputs.cache
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\bin\Debug\EventManagement.exe.config
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\bin\Debug\EventManagement.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\bin\Debug\EventManagement.pdb
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\obj\Debug\EventManagement.exe
+C:\Users\052899\Documents\GitHub\szf-ausbildung\07 C# Fundamentals\LE_04_01\EventManagement\EventManagement\obj\Debug\EventManagement.pdb
